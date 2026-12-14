@@ -1,0 +1,192 @@
+{
+ "surrogates": 2000,
+ "mainshocks_M75": 360,
+ "bands": [
+  {
+   "speed_km_per_year": [
+    150,
+    200
+   ],
+   "series": {
+    "observed": 10,
+    "surrogate_mean": 9.75,
+    "z": 0.07,
+    "p_local": 0.5007,
+    "surrogate_max": 25
+   },
+   "bundles": {
+    "observed": 6,
+    "surrogate_mean": 8.44,
+    "z": -0.88,
+    "p_local": 0.8601,
+    "surrogate_max": 19
+   }
+  },
+  {
+   "speed_km_per_year": [
+    200,
+    270
+   ],
+   "series": {
+    "observed": 29,
+    "surrogate_mean": 16.68,
+    "z": 2.62,
+    "p_local": 0.0105,
+    "surrogate_max": 37
+   },
+   "bundles": {
+    "observed": 22,
+    "surrogate_mean": 13.87,
+    "z": 2.26,
+    "p_local": 0.0235,
+    "surrogate_max": 26
+   }
+  },
+  {
+   "speed_km_per_year": [
+    270,
+    330
+   ],
+   "series": {
+    "observed": 15,
+    "surrogate_mean": 16.16,
+    "z": -0.26,
+    "p_local": 0.6217,
+    "surrogate_max": 35
+   },
+   "bundles": {
+    "observed": 14,
+    "surrogate_mean": 13.42,
+    "z": 0.17,
+    "p_local": 0.4708,
+    "surrogate_max": 25
+   }
+  },
+  {
+   "speed_km_per_year": [
+    330,
+    400
+   ],
+   "series": {
+    "observed": 26,
+    "surrogate_mean": 19.7,
+    "z": 1.29,
+    "p_local": 0.1189,
+    "surrogate_max": 38
+   },
+   "bundles": {
+    "observed": 19,
+    "surrogate_mean": 16.1,
+    "z": 0.79,
+    "p_local": 0.2554,
+    "surrogate_max": 29
+   }
+  },
+  {
+   "speed_km_per_year": [
+    400,
+    500
+   ],
+   "series": {
+    "observed": 37,
+    "surrogate_mean": 29.41,
+    "z": 1.2,
+    "p_local": 0.1349,
+    "surrogate_max": 51
+   },
+   "bundles": {
+    "observed": 27,
+    "surrogate_mean": 23.46,
+    "z": 0.77,
+    "p_local": 0.2504,
+    "surrogate_max": 39
+   }
+  },
+  {
+   "speed_km_per_year": [
+    500,
+    600
+   ],
+   "series": {
+    "observed": 27,
+    "surrogate_mean": 30.05,
+    "z": -0.47,
+    "p_local": 0.7016,
+    "surrogate_max": 55
+   },
+   "bundles": {
+    "observed": 23,
+    "surrogate_mean": 23.79,
+    "z": -0.17,
+    "p_local": 0.5952,
+    "surrogate_max": 42
+   }
+  },
+  {
+   "speed_km_per_year": [
+    600,
+    700
+   ],
+   "series": {
+    "observed": 40,
+    "surrogate_mean": 29.94,
+    "z": 1.56,
+    "p_local": 0.072,
+    "surrogate_max": 61
+   },
+   "bundles": {
+    "observed": 30,
+    "surrogate_mean": 23.87,
+    "z": 1.31,
+    "p_local": 0.1154,
+    "surrogate_max": 41
+   }
+  },
+  {
+   "speed_km_per_year": [
+    700,
+    850
+   ],
+   "series": {
+    "observed": 78,
+    "surrogate_mean": 45.61,
+    "z": 4.06,
+    "p_local": 0.0005,
+    "surrogate_max": 76
+   },
+   "bundles": {
+    "observed": 54,
+    "surrogate_mean": 35.68,
+    "z": 3.28,
+    "p_local": 0.0015,
+    "surrogate_max": 55
+   }
+  },
+  {
+   "speed_km_per_year": [
+    850,
+    1000
+   ],
+   "series": {
+    "observed": 44,
+    "surrogate_mean": 45.58,
+    "z": -0.19,
+    "p_local": 0.5862,
+    "surrogate_max": 82
+   },
+   "bundles": {
+    "observed": 38,
+    "surrogate_mean": 35.85,
+    "z": 0.37,
+    "p_local": 0.3793,
+    "surrogate_max": 57
+   }
+  }
+ ],
+ "p_global_bundles": 0.0055,
+ "total_bundles": {
+  "observed": 233,
+  "surrogate_mean": 194.5,
+  "p": 0.007
+ }
+}

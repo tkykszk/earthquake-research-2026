@@ -1,0 +1,101 @@
+{
+ "mainshocks_M75": 360,
+ "surrogates": 2000,
+ "statistics": {
+  "lines": {
+   "observed": 480,
+   "surrogate_mean": 422.63,
+   "p_one_sided": 0.0075
+  },
+  "len4": {
+   "observed": 413,
+   "surrogate_mean": 351.67,
+   "p_one_sided": 0.005
+  },
+  "len5": {
+   "observed": 306,
+   "surrogate_mean": 242.98,
+   "p_one_sided": 0.0025
+  },
+  "len6": {
+   "observed": 144,
+   "surrogate_mean": 120.98,
+   "p_one_sided": 0.0725
+  },
+  "p1e3": {
+   "observed": 101,
+   "surrogate_mean": 95.35,
+   "p_one_sided": 0.3468
+  },
+  "p1e4": {
+   "observed": 16,
+   "surrogate_mean": 13.9,
+   "p_one_sided": 0.3433
+  },
+  "events": {
+   "observed": 352,
+   "surrogate_mean": 352.12,
+   "p_one_sided": 0.6137
+  },
+  "sumlogp": {
+   "observed": 1278.9884920570566,
+   "surrogate_mean": 1125.39,
+   "p_one_sided": 0.0115
+  },
+  "zone5": {
+   "observed": 290,
+   "surrogate_mean": 229.84,
+   "p_one_sided": 0.002
+  },
+  "zone6": {
+   "observed": 125,
+   "surrogate_mean": 105.08,
+   "p_one_sided": 0.09
+  },
+  "zone7": {
+   "observed": 38,
+   "surrogate_mean": 31.94,
+   "p_one_sided": 0.2464
+  },
+  "len7": {
+   "observed": 53,
+   "surrogate_mean": 43.16,
+   "p_one_sided": 0.1719
+  },
+  "len8": {
+   "observed": 20,
+   "surrogate_mean": 12.14,
+   "p_one_sided": 0.092
+  },
+  "slow_lines": {
+   "observed": 320,
+   "surrogate_mean": 284.29,
+   "p_one_sided": 0.0285
+  },
+  "slow_len5": {
+   "observed": 209,
+   "surrogate_mean": 167.03,
+   "p_one_sided": 0.0095
+  },
+  "slow_len6": {
+   "observed": 95,
+   "surrogate_mean": 85.48,
+   "p_one_sided": 0.2339
+  },
+  "slow_p1e3": {
+   "observed": 52,
+   "surrogate_mean": 59.83,
+   "p_one_sided": 0.7826
+  },
+  "slow_p1e4": {
+   "observed": 8,
+   "surrogate_mean": 8.1,
+   "p_one_sided": 0.5052
+  },
+  "slow_sumlogp": {
+   "observed": 835.104260868622,
+   "surrogate_mean": 749.86,
+   "p_one_sided": 0.055
+  }
+ }
+}

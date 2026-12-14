@@ -1,0 +1,471 @@
+{
+ "weeks": 3486,
+ "targets": 5231,
+ "baseline_total": 5027.55,
+ "cond": [
+  {
+   "nmin": 5,
+   "rmin": 1.5,
+   "band_weeks": 23593,
+   "band_weeks_with_event": 980,
+   "p_band_week": 0.04154,
+   "p0_band_week": 0.03422,
+   "weeks_with_band": 3417,
+   "weeks_with_event": 627,
+   "events": 724,
+   "expected": 587.01,
+   "p_week": 0.18349,
+   "p0_week": 0.15439,
+   "tau": 0.11676,
+   "caught": 0.13841,
+   "wf_predicted_weeks": 614.13,
+   "wf_p_mean": 0.17973,
+   "wf_from2010": {
+    "weeks": 877,
+    "predicted": 236.38,
+    "observed": 210,
+    "p0": 193.58
+   },
+   "first_last_year": [
+    1960,
+    2026
+   ],
+   "mean_bands_per_week": 6.9
+  },
+  {
+   "nmin": 5,
+   "rmin": 2.0,
+   "band_weeks": 10946,
+   "band_weeks_with_event": 401,
+   "p_band_week": 0.03663,
+   "p0_band_week": 0.02834,
+   "weeks_with_band": 2878,
+   "weeks_with_event": 271,
+   "events": 301,
+   "expected": 225.23,
+   "p_week": 0.09416,
+   "p0_week": 0.07411,
+   "tau": 0.0448,
+   "caught": 0.05754,
+   "wf_predicted_weeks": 260.36,
+   "wf_p_mean": 0.09047,
+   "wf_from2010": {
+    "weeks": 773,
+    "predicted": 89.72,
+    "observed": 80,
+    "p0": 67.33
+   },
+   "first_last_year": [
+    1960,
+    2026
+   ],
+   "mean_bands_per_week": 3.8
+  },
+  {
+   "nmin": 5,
+   "rmin": 2.5,
+   "band_weeks": 4775,
+   "band_weeks_with_event": 165,
+   "p_band_week": 0.03455,
+   "p0_band_week": 0.02376,
+   "weeks_with_band": 1707,
+   "weeks_with_event": 103,
+   "events": 120,
+   "expected": 81.29,
+   "p_week": 0.06034,
+   "p0_week": 0.04604,
+   "tau": 0.01617,
+   "caught": 0.02294,
+   "wf_predicted_weeks": 112.16,
+   "wf_p_mean": 0.0657,
+   "wf_from2010": {
+    "weeks": 310,
+    "predicted": 23.91,
+    "observed": 21,
+    "p0": 16.28
+   },
+   "first_last_year": [
+    1960,
+    2025
+   ],
+   "mean_bands_per_week": 2.8
+  },
+  {
+   "nmin": 5,
+   "rmin": 3.0,
+   "band_weeks": 2097,
+   "band_weeks_with_event": 74,
+   "p_band_week": 0.03529,
+   "p0_band_week": 0.02193,
+   "weeks_with_band": 1021,
+   "weeks_with_event": 44,
+   "events": 51,
+   "expected": 32.39,
+   "p_week": 0.0431,
+   "p0_week": 0.03109,
+   "tau": 0.00644,
+   "caught": 0.00975,
+   "wf_predicted_weeks": 48.79,
+   "wf_p_mean": 0.04779,
+   "wf_from2010": {
+    "weeks": 117,
+    "predicted": 6.16,
+    "observed": 5,
+    "p0": 3.98
+   },
+   "first_last_year": [
+    1960,
+    2024
+   ],
+   "mean_bands_per_week": 2.05
+  },
+  {
+   "nmin": 6,
+   "rmin": 1.5,
+   "band_weeks": 15015,
+   "band_weeks_with_event": 604,
+   "p_band_week": 0.04023,
+   "p0_band_week": 0.03377,
+   "weeks_with_band": 2924,
+   "weeks_with_event": 400,
+   "events": 458,
+   "expected": 367.28,
+   "p_week": 0.1368,
+   "p0_week": 0.11465,
+   "tau": 0.07305,
+   "caught": 0.08755,
+   "wf_predicted_weeks": 419.03,
+   "wf_p_mean": 0.14331,
+   "wf_from2010": {
+    "weeks": 877,
+    "predicted": 216.31,
+    "observed": 187,
+    "p0": 171.45
+   },
+   "first_last_year": [
+    1960,
+    2026
+   ],
+   "mean_bands_per_week": 5.14
+  },
+  {
+   "nmin": 6,
+   "rmin": 2.0,
+   "band_weeks": 7128,
+   "band_weeks_with_event": 254,
+   "p_band_week": 0.03563,
+   "p0_band_week": 0.02802,
+   "weeks_with_band": 2463,
+   "weeks_with_event": 192,
+   "events": 214,
+   "expected": 153.52,
+   "p_week": 0.07795,
+   "p0_week": 0.05976,
+   "tau": 0.03054,
+   "caught": 0.04091,
+   "wf_predicted_weeks": 203.07,
+   "wf_p_mean": 0.08245,
+   "wf_from2010": {
+    "weeks": 762,
+    "predicted": 81.17,
+    "observed": 65,
+    "p0": 56.85
+   },
+   "first_last_year": [
+    1960,
+    2026
+   ],
+   "mean_bands_per_week": 2.89
+  },
+  {
+   "nmin": 6,
+   "rmin": 2.5,
+   "band_weeks": 3142,
+   "band_weeks_with_event": 107,
+   "p_band_week": 0.03405,
+   "p0_band_week": 0.02372,
+   "weeks_with_band": 1524,
+   "weeks_with_event": 74,
+   "events": 86,
+   "expected": 55.62,
+   "p_week": 0.04856,
+   "p0_week": 0.03559,
+   "tau": 0.01106,
+   "caught": 0.01644,
+   "wf_predicted_weeks": 80.22,
+   "wf_p_mean": 0.05264,
+   "wf_from2010": {
+    "weeks": 296,
+    "predicted": 21.71,
+    "observed": 19,
+    "p0": 14.08
+   },
+   "first_last_year": [
+    1960,
+    2025
+   ],
+   "mean_bands_per_week": 2.06
+  },
+  {
+   "nmin": 6,
+   "rmin": 3.0,
+   "band_weeks": 1259,
+   "band_weeks_with_event": 41,
+   "p_band_week": 0.03257,
+   "p0_band_week": 0.02137,
+   "weeks_with_band": 770,
+   "weeks_with_event": 26,
+   "events": 31,
+   "expected": 19.66,
+   "p_week": 0.03377,
+   "p0_week": 0.02516,
+   "tau": 0.00391,
+   "caught": 0.00593,
+   "wf_predicted_weeks": 29.36,
+   "wf_p_mean": 0.03813,
+   "wf_from2010": {
+    "weeks": 111,
+    "predicted": 5.7,
+    "observed": 5,
+    "p0": 3.68
+   },
+   "first_last_year": [
+    1960,
+    2024
+   ],
+   "mean_bands_per_week": 1.64
+  },
+  {
+   "nmin": 7,
+   "rmin": 1.5,
+   "band_weeks": 7084,
+   "band_weeks_with_event": 277,
+   "p_band_week": 0.0391,
+   "p0_band_week": 0.03199,
+   "weeks_with_band": 2139,
+   "weeks_with_event": 186,
+   "events": 196,
+   "expected": 159.51,
+   "p_week": 0.08696,
+   "p0_week": 0.07028,
+   "tau": 0.03173,
+   "caught": 0.03747,
+   "wf_predicted_weeks": 196.3,
+   "wf_p_mean": 0.09177,
+   "wf_from2010": {
+    "weeks": 870,
+    "predicted": 116.01,
+    "observed": 102,
+    "p0": 90.9
+   },
+   "first_last_year": [
+    1960,
+    2026
+   ],
+   "mean_bands_per_week": 3.31
+  },
+  {
+   "nmin": 7,
+   "rmin": 2.0,
+   "band_weeks": 3041,
+   "band_weeks_with_event": 107,
+   "p_band_week": 0.03519,
+   "p0_band_week": 0.02796,
+   "weeks_with_band": 1651,
+   "weeks_with_event": 89,
+   "events": 94,
+   "expected": 66.27,
+   "p_week": 0.05391,
+   "p0_week": 0.03908,
+   "tau": 0.01318,
+   "caught": 0.01797,
+   "wf_predicted_weeks": 90.79,
+   "wf_p_mean": 0.05499,
+   "wf_from2010": {
+    "weeks": 733,
+    "predicted": 50.22,
+    "observed": 43,
+    "p0": 34.24
+   },
+   "first_last_year": [
+    1960,
+    2026
+   ],
+   "mean_bands_per_week": 1.84
+  },
+  {
+   "nmin": 7,
+   "rmin": 2.5,
+   "band_weeks": 1031,
+   "band_weeks_with_event": 33,
+   "p_band_week": 0.03201,
+   "p0_band_week": 0.02285,
+   "weeks_with_band": 744,
+   "weeks_with_event": 25,
+   "events": 27,
+   "expected": 18.7,
+   "p_week": 0.0336,
+   "p0_week": 0.0247,
+   "tau": 0.00372,
+   "caught": 0.00516,
+   "wf_predicted_weeks": 24.13,
+   "wf_p_mean": 0.03244,
+   "wf_from2010": {
+    "weeks": 238,
+    "predicted": 8.61,
+    "observed": 8,
+    "p0": 5.88
+   },
+   "first_last_year": [
+    1963,
+    2025
+   ],
+   "mean_bands_per_week": 1.39
+  },
+  {
+   "nmin": 7,
+   "rmin": 3.0,
+   "band_weeks": 385,
+   "band_weeks_with_event": 17,
+   "p_band_week": 0.04416,
+   "p0_band_week": 0.02071,
+   "weeks_with_band": 329,
+   "weeks_with_event": 13,
+   "events": 14,
+   "expected": 6.76,
+   "p_week": 0.03951,
+   "p0_week": 0.02028,
+   "tau": 0.00134,
+   "caught": 0.00268,
+   "wf_predicted_weeks": 10.56,
+   "wf_p_mean": 0.03209,
+   "wf_from2010": {
+    "weeks": 58,
+    "predicted": 2.68,
+    "observed": 3,
+    "p0": 1.44
+   },
+   "first_last_year": [
+    1963,
+    2024
+   ],
+   "mean_bands_per_week": 1.17
+  },
+  {
+   "nmin": 8,
+   "rmin": 1.5,
+   "band_weeks": 4342,
+   "band_weeks_with_event": 169,
+   "p_band_week": 0.03892,
+   "p0_band_week": 0.03233,
+   "weeks_with_band": 1043,
+   "weeks_with_event": 100,
+   "events": 106,
+   "expected": 86.18,
+   "p_week": 0.09588,
+   "p0_week": 0.07736,
+   "tau": 0.01714,
+   "caught": 0.02026,
+   "wf_predicted_weeks": 112.27,
+   "wf_p_mean": 0.10764,
+   "wf_from2010": {
+    "weeks": 832,
+    "predicted": 103.68,
+    "observed": 86,
+    "p0": 74.36
+   },
+   "first_last_year": [
+    1984,
+    2026
+   ],
+   "mean_bands_per_week": 4.16
+  },
+  {
+   "nmin": 8,
+   "rmin": 2.0,
+   "band_weeks": 1731,
+   "band_weeks_with_event": 53,
+   "p_band_week": 0.03062,
+   "p0_band_week": 0.02678,
+   "weeks_with_band": 824,
+   "weeks_with_event": 41,
+   "events": 45,
+   "expected": 31.31,
+   "p_week": 0.04976,
+   "p0_week": 0.03696,
+   "tau": 0.00623,
+   "caught": 0.0086,
+   "wf_predicted_weeks": 50.97,
+   "wf_p_mean": 0.06186,
+   "wf_from2010": {
+    "weeks": 670,
+    "predicted": 45.3,
+    "observed": 34,
+    "p0": 27.22
+   },
+   "first_last_year": [
+    2005,
+    2026
+   ],
+   "mean_bands_per_week": 2.1
+  },
+  {
+   "nmin": 8,
+   "rmin": 2.5,
+   "band_weeks": 527,
+   "band_weeks_with_event": 17,
+   "p_band_week": 0.03226,
+   "p0_band_week": 0.02012,
+   "weeks_with_band": 328,
+   "weeks_with_event": 11,
+   "events": 13,
+   "expected": 6.69,
+   "p_week": 0.03354,
+   "p0_week": 0.02009,
+   "tau": 0.00133,
+   "caught": 0.00249,
+   "wf_predicted_weeks": 12.54,
+   "wf_p_mean": 0.03824,
+   "wf_from2010": {
+    "weeks": 205,
+    "predicted": 8.63,
+    "observed": 6,
+    "p0": 4.47
+   },
+   "first_last_year": [
+    2005,
+    2025
+   ],
+   "mean_bands_per_week": 1.61
+  },
+  {
+   "nmin": 8,
+   "rmin": 3.0,
+   "band_weeks": 182,
+   "band_weeks_with_event": 7,
+   "p_band_week": 0.03846,
+   "p0_band_week": 0.02064,
+   "weeks_with_band": 128,
+   "weeks_with_event": 5,
+   "events": 6,
+   "expected": 2.58,
+   "p_week": 0.03906,
+   "p0_week": 0.01994,
+   "tau": 0.00051,
+   "caught": 0.00115,
+   "wf_predicted_weeks": 4.16,
+   "wf_p_mean": 0.03251,
+   "wf_from2010": {
+    "weeks": 45,
+    "predicted": 1.92,
+    "observed": 2,
+    "p0": 1.12
+   },
+   "first_last_year": [
+    2005,
+    2024
+   ],
+   "mean_bands_per_week": 1.42
+  }
+ ]
+}

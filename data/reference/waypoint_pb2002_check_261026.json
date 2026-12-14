@@ -1,0 +1,1121 @@
+[
+{
+"name": "NZ-S",
+"lat": -45.0,
+"lon": 174.0,
+"pair": "PA-AU",
+"any_km": 298,
+"any_name": "AU-PA",
+"pair_km": 298,
+"pair_pt": [
+-42.39,
+173.13
+]
+},
+{
+"name": "NZ",
+"lat": -42.0,
+"lon": 174.0,
+"pair": "PA-AU",
+"any_km": 27,
+"any_name": "AU-PA",
+"pair_km": 27,
+"pair_pt": [
+-42.24,
+174.07
+]
+},
+{
+"name": "Hikurangi",
+"lat": -40.0,
+"lon": 176.0,
+"pair": "PA-AU",
+"any_km": 4,
+"any_name": "KE-AU",
+"pair_km": 233,
+"pair_pt": [
+-42.06,
+175.5
+]
+},
+{
+"name": "NZ-N",
+"lat": -36.0,
+"lon": 178.0,
+"pair": "PA-AU",
+"any_km": 13,
+"any_name": "KE-AU",
+"pair_km": 707,
+"pair_pt": [
+-42.06,
+175.5
+]
+},
+{
+"name": "Kermadec-SS",
+"lat": -33.0,
+"lon": -179.0,
+"pair": "PA-AU",
+"any_km": 111,
+"any_name": "KE/PA",
+"pair_km": 1117,
+"pair_pt": [
+-42.06,
+175.5
+]
+},
+{
+"name": "Kermadec-S",
+"lat": -30.0,
+"lon": -178.0,
+"pair": "PA-AU",
+"any_km": 106,
+"any_name": "KE-AU",
+"pair_km": 1462,
+"pair_pt": [
+-42.06,
+175.5
+]
+},
+{
+"name": "Kermadec-C",
+"lat": -27.0,
+"lon": -177.0,
+"pair": "PA-AU",
+"any_km": 104,
+"any_name": "KE-AU",
+"pair_km": 1301,
+"pair_pt": [
+-15.53,
+-179.44
+]
+},
+{
+"name": "Kermadec-N",
+"lat": -25.0,
+"lon": -176.0,
+"pair": "PA-AU",
+"any_km": 76,
+"any_name": "KE/PA",
+"pair_km": 1113,
+"pair_pt": [
+-15.53,
+-179.44
+]
+},
+{
+"name": "Tonga",
+"lat": -23.0,
+"lon": -175.0,
+"pair": "PA-AU",
+"any_km": 42,
+"any_name": "TO/PA",
+"pair_km": 953,
+"pair_pt": [
+-15.53,
+-179.44
+]
+},
+{
+"name": "Tonga-N",
+"lat": -18.0,
+"lon": -174.0,
+"pair": "PA-AU",
+"any_km": 63,
+"any_name": "TO-NI",
+"pair_km": 641,
+"pair_pt": [
+-15.53,
+-179.44
+]
+},
+{
+"name": "Samoa",
+"lat": -15.0,
+"lon": -172.0,
+"pair": "PA-AU",
+"any_km": 62,
+"any_name": "TO/PA",
+"pair_km": 801,
+"pair_pt": [
+-15.53,
+-179.44
+]
+},
+{
+"name": "Fiji",
+"lat": -17.0,
+"lon": 178.0,
+"pair": "PA-AU",
+"any_km": 83,
+"any_name": "BR-AU",
+"pair_km": 291,
+"pair_pt": [
+-15.54,
+-179.74
+]
+},
+{
+"name": "Vanuatu",
+"lat": -16.0,
+"lon": 168.0,
+"pair": "AU-PA",
+"any_km": 157,
+"any_name": "NH/AU",
+"pair_km": 317,
+"pair_pt": [
+-13.78,
+166.15
+]
+},
+{
+"name": "Vanuatu-N",
+"lat": -13.0,
+"lon": 166.0,
+"pair": "AU-PA",
+"any_km": 7,
+"any_name": "PA/AU",
+"pair_km": 7,
+"pair_pt": [
+-13.01,
+165.94
+]
+},
+{
+"name": "Solomon-S",
+"lat": -10.5,
+"lon": 161.0,
+"pair": "AU-PA",
+"any_km": 44,
+"any_name": "PA/AU",
+"pair_km": 44,
+"pair_pt": [
+-10.79,
+160.73
+]
+},
+{
+"name": "Solomon",
+"lat": -8.0,
+"lon": 155.0,
+"pair": "AU-PA",
+"any_km": 12,
+"any_name": "WL-SS",
+"pair_km": 144,
+"pair_pt": [
+-8.17,
+156.3
+]
+},
+{
+"name": "Bougainville",
+"lat": -6.5,
+"lon": 155.0,
+"pair": "AU-PA",
+"any_km": 44,
+"any_name": "PA-NB",
+"pair_km": 235,
+"pair_pt": [
+-8.17,
+156.3
+]
+},
+{
+"name": "PNG-E",
+"lat": -6.0,
+"lon": 151.0,
+"pair": "AU-PA",
+"any_km": 50,
+"any_name": "SB/SS",
+"pair_km": 632,
+"pair_pt": [
+-8.17,
+156.3
+]
+},
+{
+"name": "PNG",
+"lat": -5.0,
+"lon": 148.0,
+"pair": "AU-PA",
+"any_km": 189,
+"any_name": "NB-SB",
+"pair_km": 982,
+"pair_pt": [
+-8.17,
+156.3
+]
+},
+{
+"name": "PNG-N",
+"lat": -3.5,
+"lon": 143.0,
+"pair": "PA-AU",
+"any_km": 52,
+"any_name": "NB\\WL",
+"pair_km": 1559,
+"pair_pt": [
+-8.17,
+156.3
+]
+},
+{
+"name": "Halmahera",
+"lat": -1.0,
+"lon": 128.0,
+"pair": "PH-EU",
+"any_km": 88,
+"any_name": "MS-BH",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Seram",
+"lat": -3.0,
+"lon": 130.5,
+"pair": "AU-BS",
+"any_km": 35,
+"any_name": "BH\\BS",
+"pair_km": 418,
+"pair_pt": [
+-5.34,
+133.45
+]
+},
+{
+"name": "Banda",
+"lat": -5.0,
+"lon": 130.0,
+"pair": "AU-BS",
+"any_km": 167,
+"any_name": "BS-TI",
+"pair_km": 351,
+"pair_pt": [
+-6.68,
+132.69
+]
+},
+{
+"name": "Banda-W",
+"lat": -7.0,
+"lon": 126.5,
+"pair": "AU-BS",
+"any_km": 27,
+"any_name": "BS-TI",
+"pair_km": 684,
+"pair_pt": [
+-6.68,
+132.69
+]
+},
+{
+"name": "Timor",
+"lat": -9.5,
+"lon": 123.0,
+"pair": "AU-BS",
+"any_km": 163,
+"any_name": "TI-AU",
+"pair_km": 1112,
+"pair_pt": [
+-6.68,
+132.69
+]
+},
+{
+"name": "Sumbawa",
+"lat": -10.0,
+"lon": 118.0,
+"pair": "AU-SU",
+"any_km": 152,
+"any_name": "SU/AU",
+"pair_km": 152,
+"pair_pt": [
+-11.36,
+117.89
+]
+},
+{
+"name": "Bali",
+"lat": -10.5,
+"lon": 114.0,
+"pair": "AU-SU",
+"any_km": 56,
+"any_name": "SU/AU",
+"pair_km": 56,
+"pair_pt": [
+-10.99,
+113.9
+]
+},
+{
+"name": "Java-E",
+"lat": -10.0,
+"lon": 111.0,
+"pair": "AU-SU",
+"any_km": 53,
+"any_name": "SU/AU",
+"pair_km": 53,
+"pair_pt": [
+-10.48,
+111.0
+]
+},
+{
+"name": "Sunda",
+"lat": -8.5,
+"lon": 108.0,
+"pair": "AU-SU",
+"any_km": 169,
+"any_name": "SU/AU",
+"pair_km": 169,
+"pair_pt": [
+-9.93,
+107.48
+]
+},
+{
+"name": "Java-W",
+"lat": -8.0,
+"lon": 104.0,
+"pair": "AU-SU",
+"any_km": 5,
+"any_name": "SU/AU",
+"pair_km": 5,
+"pair_pt": [
+-7.96,
+104.02
+]
+},
+{
+"name": "Sumatra-S",
+"lat": -5.0,
+"lon": 100.0,
+"pair": "AU-SU",
+"any_km": 54,
+"any_name": "SU/AU",
+"pair_km": 54,
+"pair_pt": [
+-4.73,
+100.41
+]
+},
+{
+"name": "Sumatra-C",
+"lat": -0.5,
+"lon": 96.5,
+"pair": "AU-SU",
+"any_km": 83,
+"any_name": "SU/AU",
+"pair_km": 83,
+"pair_pt": [
+-0.14,
+97.15
+]
+},
+{
+"name": "Sumatra-N",
+"lat": 3.0,
+"lon": 94.0,
+"pair": "IN-SU",
+"any_km": 14,
+"any_name": "BU/IN",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Borneo",
+"lat": 1.0,
+"lon": 118.0,
+"pair": "EU-PH",
+"any_km": 141,
+"any_name": "MS/SU",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Sulawesi-N",
+"lat": 3.0,
+"lon": 123.0,
+"pair": "PH-EU",
+"any_km": 87,
+"any_name": "MS/SU",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Mindanao-S",
+"lat": 6.0,
+"lon": 125.0,
+"pair": "PH-EU",
+"any_km": 254,
+"any_name": "PS\\SU",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Philippines",
+"lat": 10.0,
+"lon": 127.0,
+"pair": "PH-EU",
+"any_km": 36,
+"any_name": "PS\\SU",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Phil-N",
+"lat": 14.0,
+"lon": 126.0,
+"pair": "PH-EU",
+"any_km": 80,
+"any_name": "PS\\SU",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Luzon",
+"lat": 18.0,
+"lon": 123.0,
+"pair": "PH-EU",
+"any_km": 279,
+"any_name": "PS-SU",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Taiwan-S",
+"lat": 22.0,
+"lon": 121.0,
+"pair": "PH-EU",
+"any_km": 59,
+"any_name": "PS-YA",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Taiwan",
+"lat": 23.5,
+"lon": 121.5,
+"pair": "PH-EU",
+"any_km": 81,
+"any_name": "ON-PS",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Ryukyu-S",
+"lat": 25.5,
+"lon": 125.0,
+"pair": "PH-EU",
+"any_km": 4,
+"any_name": "YA-ON",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Ryukyu-N",
+"lat": 29.0,
+"lon": 129.5,
+"pair": "PH-EU",
+"any_km": 59,
+"any_name": "YA-ON",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Kyushu-S",
+"lat": 31.0,
+"lon": 131.5,
+"pair": "PH-EU",
+"any_km": 73,
+"any_name": "AM-ON",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Japan-S",
+"lat": 33.0,
+"lon": 135.0,
+"pair": "PH-AM",
+"any_km": 69,
+"any_name": "AM/PS",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Tokai",
+"lat": 34.5,
+"lon": 138.0,
+"pair": "PH-AM",
+"any_km": 44,
+"any_name": "AM/PS",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Sagami",
+"lat": 34.8,
+"lon": 139.5,
+"pair": "PH-ON",
+"any_km": 4,
+"any_name": "OK-PS",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Boso",
+"lat": 35.5,
+"lon": 141.5,
+"pair": "PA-ON",
+"any_km": 64,
+"any_name": "PA\\OK",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Japan-N",
+"lat": 38.0,
+"lon": 143.0,
+"pair": "PA-ON",
+"any_km": 78,
+"any_name": "PA\\OK",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Sanriku",
+"lat": 40.0,
+"lon": 144.0,
+"pair": "PA-ON",
+"any_km": 23,
+"any_name": "PA\\OK",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Hokkaido-E",
+"lat": 42.5,
+"lon": 145.5,
+"pair": "PA-ON",
+"any_km": 73,
+"any_name": "OK/PA",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Kuril-S",
+"lat": 44.5,
+"lon": 147.5,
+"pair": "PA-ON",
+"any_km": 156,
+"any_name": "OK/PA",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Kuril",
+"lat": 46.5,
+"lon": 150.5,
+"pair": "PA-ON",
+"any_km": 201,
+"any_name": "OK/PA",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Kuril-N",
+"lat": 49.0,
+"lon": 154.5,
+"pair": "PA-ON",
+"any_km": 162,
+"any_name": "OK/PA",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Kamchatka-S",
+"lat": 51.5,
+"lon": 158.0,
+"pair": "PA-ON",
+"any_km": 149,
+"any_name": "OK/PA",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Kamchatka",
+"lat": 53.5,
+"lon": 160.0,
+"pair": "PA-ON",
+"any_km": 142,
+"any_name": "OK/PA",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Kamchatka-N",
+"lat": 55.5,
+"lon": 163.0,
+"pair": "PA-ON",
+"any_km": 37,
+"any_name": "OK/NA",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Komandorski",
+"lat": 55.0,
+"lon": 168.0,
+"pair": "PA-NA",
+"any_km": 125,
+"any_name": "NA/PA",
+"pair_km": 125,
+"pair_pt": [
+54.03,
+167.03
+]
+},
+{
+"name": "Aleutian-W",
+"lat": 53.0,
+"lon": 175.0,
+"pair": "PA-NA",
+"any_km": 185,
+"any_name": "NA/PA",
+"pair_km": 185,
+"pair_pt": [
+51.44,
+174.04
+]
+},
+{
+"name": "Aleutian",
+"lat": 52.0,
+"lon": 178.0,
+"pair": "PA-NA",
+"any_km": 144,
+"any_name": "NA/PA",
+"pair_km": 144,
+"pair_pt": [
+50.77,
+177.33
+]
+},
+{
+"name": "Aleutian-E",
+"lat": 52.5,
+"lon": -177.0,
+"pair": "PA-NA",
+"any_km": 217,
+"any_name": "NA/PA",
+"pair_km": 217,
+"pair_pt": [
+50.72,
+-175.73
+]
+},
+{
+"name": "Aleutian-EE",
+"lat": 54.0,
+"lon": -167.0,
+"pair": "PA-NA",
+"any_km": 181,
+"any_name": "NA/PA",
+"pair_km": 181,
+"pair_pt": [
+52.52,
+-165.86
+]
+},
+{
+"name": "Alaska-W",
+"lat": 56.0,
+"lon": -158.0,
+"pair": "PA-NA",
+"any_km": 196,
+"any_name": "NA/PA",
+"pair_km": 196,
+"pair_pt": [
+54.37,
+-156.82
+]
+},
+{
+"name": "Alaska",
+"lat": 58.0,
+"lon": -150.0,
+"pair": "PA-NA",
+"any_km": 122,
+"any_name": "NA/PA",
+"pair_km": 122,
+"pair_pt": [
+57.16,
+-148.69
+]
+},
+{
+"name": "Alaska-E",
+"lat": 59.5,
+"lon": -145.0,
+"pair": "PA-NA",
+"any_km": 6,
+"any_name": "NA-PA",
+"pair_km": 6,
+"pair_pt": [
+59.54,
+-145.06
+]
+},
+{
+"name": "Yakutat",
+"lat": 60.0,
+"lon": -141.0,
+"pair": "PA-NA",
+"any_km": 35,
+"any_name": "NA-PA",
+"pair_km": 35,
+"pair_pt": [
+60.31,
+-141.07
+]
+},
+{
+"name": "BC",
+"lat": 53.0,
+"lon": -132.0,
+"pair": "PA-NA",
+"any_km": 29,
+"any_name": "NA-PA",
+"pair_km": 29,
+"pair_pt": [
+52.84,
+-132.35
+]
+},
+{
+"name": "Cascadia-N",
+"lat": 48.5,
+"lon": -126.5,
+"pair": "JF-NA",
+"any_km": 27,
+"any_name": "JF\\NA",
+"pair_km": 27,
+"pair_pt": [
+48.36,
+-126.81
+]
+},
+{
+"name": "Cascadia",
+"lat": 45.0,
+"lon": -124.5,
+"pair": "JF-NA",
+"any_km": 74,
+"any_name": "JF\\NA",
+"pair_km": 74,
+"pair_pt": [
+45.0,
+-125.44
+]
+},
+{
+"name": "Mendocino",
+"lat": 40.0,
+"lon": -124.5,
+"pair": "PA-NA",
+"any_km": 22,
+"any_name": "NA-PA",
+"pair_km": 22,
+"pair_pt": [
+40.09,
+-124.27
+]
+},
+{
+"name": "California",
+"lat": 37.0,
+"lon": -122.5,
+"pair": "PA-NA",
+"any_km": 48,
+"any_name": "NA-PA",
+"pair_km": 48,
+"pair_pt": [
+37.29,
+-122.11
+]
+},
+{
+"name": "California-S",
+"lat": 33.0,
+"lon": -118.5,
+"pair": "PA-NA",
+"any_km": 175,
+"any_name": "NA-PA",
+"pair_km": 175,
+"pair_pt": [
+34.43,
+-117.72
+]
+},
+{
+"name": "Baja",
+"lat": 25.0,
+"lon": -111.0,
+"pair": "PA-NA",
+"any_km": 107,
+"any_name": "NA-PA",
+"pair_km": 107,
+"pair_pt": [
+25.34,
+-110.01
+]
+},
+{
+"name": "Mexico-N",
+"lat": 21.0,
+"lon": -106.0,
+"pair": "CO-NA",
+"any_km": 42,
+"any_name": "NA/RI",
+"pair_km": 261,
+"pair_pt": [
+18.76,
+-105.25
+]
+},
+{
+"name": "Mexico",
+"lat": 18.0,
+"lon": -103.0,
+"pair": "CO-NA",
+"any_km": 48,
+"any_name": "CO\\NA",
+"pair_km": 48,
+"pair_pt": [
+17.62,
+-103.21
+]
+},
+{
+"name": "Mexico-S",
+"lat": 16.5,
+"lon": -98.0,
+"pair": "CO-NA",
+"any_km": 96,
+"any_name": "CO\\NA",
+"pair_km": 96,
+"pair_pt": [
+15.68,
+-98.28
+]
+},
+{
+"name": "Tehuantepec",
+"lat": 14.5,
+"lon": -93.0,
+"pair": "CO-NA",
+"any_km": 84,
+"any_name": "CO\\NA",
+"pair_km": 84,
+"pair_pt": [
+13.76,
+-93.16
+]
+},
+{
+"name": "C-America",
+"lat": 12.5,
+"lon": -88.5,
+"pair": "CO-CR",
+"any_km": 70,
+"any_name": "CA/CO",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Nicaragua",
+"lat": 11.0,
+"lon": -86.0,
+"pair": "CO-CR",
+"any_km": 55,
+"any_name": "PM-CA",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Costa-Rica",
+"lat": 9.0,
+"lon": -84.0,
+"pair": "CO-CR",
+"any_km": 59,
+"any_name": "CO\\PM",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Panama",
+"lat": 7.0,
+"lon": -82.0,
+"pair": "NZ-CR",
+"any_km": 5,
+"any_name": "NZ-PM",
+"pair_km": null,
+"pair_pt": null
+},
+{
+"name": "Colombia",
+"lat": 2.0,
+"lon": -80.0,
+"pair": "NZ-SA",
+"any_km": 11,
+"any_name": "NZ\\ND",
+"pair_km": 610,
+"pair_pt": [
+-3.24,
+-81.6
+]
+},
+{
+"name": "Ecuador",
+"lat": -2.0,
+"lon": -81.0,
+"pair": "NZ-SA",
+"any_km": 64,
+"any_name": "NZ\\ND",
+"pair_km": 154,
+"pair_pt": [
+-3.24,
+-81.6
+]
+},
+{
+"name": "Peru-N",
+"lat": -7.0,
+"lon": -80.0,
+"pair": "NZ-SA",
+"any_km": 174,
+"any_name": "NZ\\SA",
+"pair_km": 174,
+"pair_pt": [
+-7.39,
+-81.53
+]
+},
+{
+"name": "Peru",
+"lat": -12.0,
+"lon": -77.0,
+"pair": "NZ-SA",
+"any_km": 190,
+"any_name": "NZ\\SA",
+"pair_km": 190,
+"pair_pt": [
+-12.96,
+-78.45
+]
+},
+{
+"name": "Peru-S",
+"lat": -17.0,
+"lon": -75.0,
+"pair": "NZ-SA",
+"any_km": 41,
+"any_name": "NZ\\AP",
+"pair_km": 171,
+"pair_pt": [
+-15.74,
+-75.92
+]
+},
+{
+"name": "Arica",
+"lat": -21.0,
+"lon": -71.0,
+"pair": "NZ-SA",
+"any_km": 30,
+"any_name": "NZ\\AP",
+"pair_km": 112,
+"pair_pt": [
+-21.97,
+-71.31
+]
+},
+{
+"name": "Chile-N",
+"lat": -25.0,
+"lon": -71.0,
+"pair": "NZ-SA",
+"any_km": 52,
+"any_name": "NZ\\SA",
+"pair_km": 52,
+"pair_pt": [
+-24.97,
+-71.52
+]
+},
+{
+"name": "Chile-C",
+"lat": -30.0,
+"lon": -71.5,
+"pair": "NZ-SA",
+"any_km": 104,
+"any_name": "NZ\\SA",
+"pair_km": 104,
+"pair_pt": [
+-29.94,
+-72.58
+]
+},
+{
+"name": "Chile",
+"lat": -33.0,
+"lon": -72.0,
+"pair": "NZ-SA",
+"any_km": 82,
+"any_name": "NZ\\SA",
+"pair_km": 82,
+"pair_pt": [
+-33.03,
+-72.88
+]
+},
+{
+"name": "Chile-S",
+"lat": -38.0,
+"lon": -73.5,
+"pair": "NZ-SA",
+"any_km": 100,
+"any_name": "NZ\\SA",
+"pair_km": 100,
+"pair_pt": [
+-37.93,
+-74.63
+]
+},
+{
+"name": "Chiloe",
+"lat": -42.0,
+"lon": -75.0,
+"pair": "AN-SA",
+"any_km": 33,
+"any_name": "NZ\\SA",
+"pair_km": 415,
+"pair_pt": [
+-45.66,
+-76.01
+]
+},
+{
+"name": "S-Chile",
+"lat": -45.0,
+"lon": -75.0,
+"pair": "AN-SA",
+"any_km": 66,
+"any_name": "NZ\\SA",
+"pair_km": 107,
+"pair_pt": [
+-45.66,
+-76.01
+]
+}
+]
