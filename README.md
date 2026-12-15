@@ -6,7 +6,7 @@ Mogi (1968) reported that the source regions of great earthquakes migrated along
 
 Each earthquake is placed on a **baseline**: one closed line around the Pacific, drawn along plate boundaries. Its position is the distance along that line (km). On a plot of origin time against position, a migration at constant speed is a straight line.
 
-## Main results (abstract v0.5.1, data up to 2026-10-24)
+## Main results (abstract v0.6.0, data up to 2026-10-24)
 
 The study uses 360 mainshocks of M7.5 or larger (depth ≤ 300 km), selected with the rupture-adaptive window declustering described below. Chance is represented by surrogate data that keep the clustering of earthquakes in space and time.
 
@@ -25,7 +25,7 @@ A migration series is a set of M7.5+ mainshocks at 3 or more places that advance
 
 | Document | Contents |
 |---|---|
-| [docs/eqpsj2026_abstract_v0.5.1.ja.pdf](docs/eqpsj2026_abstract_v0.5.1.ja.pdf) | Extended abstract (Japanese, 6 pages): definitions, the four items above, figures. v0.5.1 corrects the wording of three sentences of the submitted version ([v0.5.0](docs/eqpsj2026_abstract_v0.5.0.ja.pdf)); the numbers and conclusions are the same. The main correction: the position-shift test compares the ratio to the expected number, not the count |
+| [docs/eqpsj2026_abstract_v0.6.0.ja.pdf](docs/eqpsj2026_abstract_v0.6.0.ja.pdf) | Extended abstract (Japanese, 7 pages): definitions, the four items above, figures. v0.6.0 revises the submitted and printed version ([v0.5.0](docs/eqpsj2026_abstract_v0.5.0.ja.pdf), 6 pages); the numbers and conclusions are the same. What changed: (1) the position-shift test compares the ratio to the expected number, not the count, and the count comparison is now given beside it (330 of 10,000 trials, p = 0.033); (2) the 1,731 interval-weeks are counted with series speeds rounded to integers (1,752 and 1.14% without rounding); (3) what the shape comparison p = 0.18 is compared with |
 | [docs/rawd_paper_draft.ja.pdf](docs/rawd_paper_draft.ja.pdf) | How mainshocks are selected: rupture-adaptive window declustering (RAWD). Draft paper (Japanese) |
 | [docs/rawd_subnote.ja.pdf](docs/rawd_subnote.ja.pdf) | A companion note to the RAWD paper in question-and-answer form (Japanese) |
 | [docs/baseline.md](docs/baseline.md) ([日本語](docs/baseline.ja.md)) | Why the baseline exists and every choice made in building it |
@@ -70,7 +70,7 @@ Code: Apache License 2.0 ([LICENSE](LICENSE)). Documents, figures, the baseline,
 
 地震の位置は、**基準線**（プレート境界に沿って引いた、太平洋をかこむ 1 本の閉じた線）に沿った長さ（km）で表します。横軸を発震時刻、縦軸を位置とする図で、一定の速さの移動は直線になります。
 
-### 主な結果（予稿 v0.5.1、2026-10-24 までのデータ）
+### 主な結果（予稿 v0.6.0、2026-10-24 までのデータ）
 
 対象は、M7.5 以上・深さ 300 km 以下の本震 360 件です。本震は、下の「破壊域適応型の窓法」で選びました。偶然の場合は、地震が近い場所・近い時刻に集まる性質を保った代替データで表します。
 
@@ -89,7 +89,7 @@ Code: Apache License 2.0 ([LICENSE](LICENSE)). Documents, figures, the baseline,
 
 | 文書 | 中身 |
 |---|---|
-| [docs/eqpsj2026_abstract_v0.5.1.ja.pdf](docs/eqpsj2026_abstract_v0.5.1.ja.pdf) | 予稿（6 ページ）：定義、上の 4 項目、図。v0.5.1 は、学会へ出した版（[v0.5.0](docs/eqpsj2026_abstract_v0.5.0.ja.pdf)）の文を 3 か所直した版で、数字と結論は同じです。主な直し：位置シフト・モンテカルロ検定で比べた量は、件数ではなく、期待数に対する倍率です |
+| [docs/eqpsj2026_abstract_v0.6.0.ja.pdf](docs/eqpsj2026_abstract_v0.6.0.ja.pdf) | 予稿（7 ページ）：定義、上の 4 項目、図。v0.6.0 は、学会へ出して印刷された版（[v0.5.0](docs/eqpsj2026_abstract_v0.5.0.ja.pdf)、6 ページ）を直した版で、数字と結論は同じです。変えた所：(1) 位置シフト・モンテカルロ検定で比べた量は、件数ではなく、期待数に対する倍率。件数だけの比べ（10,000 回のうち 330 回、p = 0.033）も並べて書いた。(2) 延べ 1,731 は、系列の速さを整数に丸めた数え方の値（丸めないと 1,752・1.14%）。(3) 速さの分布の形の p = 0.18 が、何との比べか |
 | [docs/rawd_paper_draft.ja.pdf](docs/rawd_paper_draft.ja.pdf) | 本震の選び方：破壊域適応型の窓法（Rupture-adaptive window declustering、RAWD）。論文の草稿 |
 | [docs/rawd_subnote.ja.pdf](docs/rawd_subnote.ja.pdf) | RAWD の論文を、問いと答えの形で読むための補助のノート |
 | [docs/baseline.ja.md](docs/baseline.ja.md)（[English](docs/baseline.md)） | 基準線が要る理由と、作るときに決めたことの全部 |
