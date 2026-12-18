@@ -3,3 +3,7 @@ __pycache__/
 .DS_Store
 .env
 node_modules/
+# the catalogue fetched by rawd/update.py (the viewer holds the same data)
+rawd/data/usgs_japan_M4_latest.csv
+*.tmp
+*.bak

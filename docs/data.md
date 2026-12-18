@@ -30,8 +30,8 @@ Columns of `mainshocks_M75_rawd_20261119.csv`: `id, date_utc, decimal_year, lati
 
 ## results/migration_series_v0.5.0/
 
-Main setting of the abstract: speed 150–1,000 km/year, half width 270 km, at most 12 years between neighbouring mainshocks, line probability ≤ 0.01, 3 or more places advancing in order.
-予稿の主の条件：速さ 150〜1,000 km/年、直線の上下 270 km、隣の本震との間隔 12 年以内、線の確率 0.01 以下、順に進む 3 か所以上。
+Main setting of the abstract (items 1 and 2; items 3 and 4 use a half width of 400 km): speed 150–1,000 km/year, half width 270 km, at most 12 years between neighbouring mainshocks, line probability ≤ 0.01, 3 or more places advancing in order.
+予稿の主の条件（項目 1・2。項目 3・4 は直線の上下 400 km）：速さ 150〜1,000 km/年、直線の上下 270 km、隣の本震との間隔 12 年以内、線の確率 0.01 以下、順に進む 3 か所以上。
 
 | File | Contents |
 |---|---|

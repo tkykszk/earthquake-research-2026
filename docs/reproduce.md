@@ -94,6 +94,8 @@ python scripts/analysis/rev_reason.py data/events/ring_rawd_20261119.json $Q/opp
 
 The output equals `$Q/opposite_side/out.txt`. Expected for the main setting, weeks after the two intervals have separated: 3.88 times in the estimated interval, 0.72 times on the opposite side; 95% interval of the ratio 0.82–28.95 (bootstrap over 16 latest mainshocks, 2,000 resamples). The interval includes 1.
 
+Detection half width: the series behind the estimated intervals are detected within ±400 km of the line (the same width as the interval), not the ±270 km of items 1 and 2. / 項目 4 の系列は、直線の上下 400 km で探したものです（項目 1・2 は 270 km）。
+
 Two notes on the numbers. (1) The 1,731 interval-weeks and 1.16% come from the intermediate table, in which the speed of each series is rounded to an integer; the same count without rounding gives 1,752 interval-weeks and 1.14% (this is the count in `out.txt`, "週 1752"). (2) The scripts that build the intermediate table and the dumps from the event file (and that run the 10,000 position-shift trials) are not included yet.
 
 項目 4 は、途中の結果（推定区間と週の組の表、位置シフト検定の試行ごとの数、反対側との比べの元のデータ）から計算し直せます。主の条件（本震 8 件以上の系列、観測期待比 2.0 以上）で出るはずの値：延べ 1,731、824 週、起きた 20（地震 16 件）、確率 1.16%、長期平均確率 0.34%（3.4 倍）、95% 信頼区間 0.49〜2.46%・1.6〜6.7 倍、2010 年以降の確率の合計 11.99 週（実際 12 週、長期平均 3.74 週）、位置シフト検定 16 件対 4.2 件・倍率 3.81（倍率がこれ以上の試行は 10,000 回のうち 1 回、p = 0.0002。この検定は、件数ではなく倍率＝中に入った数 ÷ 期待数で比べる。件数だけで比べると、16 件以上の試行は 330 回で p = 0.033）、反対側との比べ 3.88 倍と 0.72 倍（比の 95% 信頼区間 0.82〜28.95）。延べ 1,731・1.16% は、系列の速さを整数に丸めた表から出た値で、丸めない数え方では 1,752・1.14% です。途中の結果を地震のファイルから作るスクリプトは、まだ入っていません。

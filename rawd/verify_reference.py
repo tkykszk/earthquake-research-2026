@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-# Copyright 2026 Suzuki Taka
+# Copyright 2026 tkykszk <tkykszk@gmail.com>
 # Licensed under the Apache License, Version 2.0 (see LICENSE)
 """手元で分類した結果を、参照データ（この研究の分類の結果）と、地震の id で照合する。
 

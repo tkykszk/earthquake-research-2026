@@ -1,6 +1,6 @@
 # Documents, figures and project-made data: CC BY 4.0
 
-Copyright (c) 2026 Tkjk Suzuki
+Copyright (c) 2026 tkykszk <tkykszk@gmail.com>
 
 The following are licensed under the Creative Commons Attribution 4.0 International
 License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
