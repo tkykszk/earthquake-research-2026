@@ -1,7 +1,7 @@
 # Notice
 
 Earthquake research 2026: hypocentre migration along the circum-Pacific seismic belt
-Copyright 2026 tkykszk <tkykszk@gmail.com>
+Copyright 2026 Suzuki Taka <tkykszk@gmail.com>
 
 Code in this repository is licensed under the Apache License, Version 2.0 ([LICENSE](LICENSE)).
 Documents, figures, the baseline, derived data and results are licensed under CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).

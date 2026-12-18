@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-# Copyright 2026 tkykszk <tkykszk@gmail.com>
+# Copyright 2026 Suzuki Taka <tkykszk@gmail.com>
 # Licensed under the Apache License, Version 2.0 (see LICENSE). SPDX-License-Identifier: Apache-2.0
 """Rupture-adaptive window declustering（破壊域適応型の窓法）の参照実装
 
